@@ -1,0 +1,34 @@
+{
+    "name": "automatio/laravel-automatio",
+    "description": "The Automatio agent in Laravel: hand it research and web tasks from your queue and get an event with the answer",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "automatio", "ai", "ai-agent", "agent", "research", "web-search", "queue"],
+    "homepage": "https://github.com/automatio-co/laravel-automatio",
+    "authors": [{ "name": "Automatio", "email": "support@automatio.ai", "homepage": "https://automatio.ai" }],
+    "support": {
+        "issues": "https://github.com/automatio-co/laravel-automatio/issues",
+        "source": "https://github.com/automatio-co/laravel-automatio"
+    },
+    "require": {
+        "php": "^8.2",
+        "automatio/automatio-php": "^1.1",
+        "illuminate/console": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/http": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/queue": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/support": "^11.0 || ^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0 || ^10.0 || ^11.0"
+    },
+    "autoload": { "psr-4": { "Automatio\\Laravel\\": "src/" } },
+    "autoload-dev": { "psr-4": { "Automatio\\Laravel\\Tests\\": "tests/" } },
+    "extra": {
+        "laravel": {
+            "providers": ["Automatio\\Laravel\\AutomatioServiceProvider"],
+            "aliases": { "Automatio": "Automatio\\Laravel\\Facades\\Automatio" }
+        }
+    },
+    "scripts": { "test": "phpunit" },
+    "config": { "sort-packages": true }
+}
